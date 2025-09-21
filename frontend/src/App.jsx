@@ -254,7 +254,7 @@ export default function App() {
                   </div>
                 );
               })}
-              {!notifs.length && <div style={{ opacity:.75 }}>No notifications yet. Try “Refresh Current”.</div>}
+              {!notifs.length && <div style={{ opacity:.75 }}>No notifications yet. Try “Refresh”.</div>}
             </div>
           </Card>
 
