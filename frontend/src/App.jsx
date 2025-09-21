@@ -207,7 +207,7 @@ export default function App() {
             style={{ ...styles.btn, opacity: busy ? 0.65 : 1 }}
             title="Pull & score fresh news for current companies"
           >
-            {busy ? "Ingesting…" : "Refresh Current"}
+            {busy ? "Ingesting…" : "Refresh"}
           </button>
         </div>
       </header>
